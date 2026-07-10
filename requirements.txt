@@ -16,12 +16,4 @@ qrcode==8.2
 SQLAlchemy==2.0.51
 typing_extensions==4.15.0
 Werkzeug==3.1.8
-
-# ⚡ Ecosistema Supabase & Almacenamiento externo
-supabase==2.13.0
-postgrest==0.19.1
-httpx==0.28.1
-
-# 🛠️ Validación de Datos (Fijadas para evitar fallas de compilación en Windows)
-pydantic==2.10.6
-pydantic_core==2.27.2
+gunicorn==23.0.0
